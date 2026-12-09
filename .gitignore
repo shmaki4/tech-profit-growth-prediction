@@ -1,0 +1,20 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+~$*.docx
+~$*.xlsx
+
+# Локальные отчёты, черновики и справочные шаблоны (не входят в репозиторий)
+report/
+Отчет_прогнозирование_роста_прибыли.docx
+Общие_правила_оформления_курсовых_работ,_выпускных_квалификационных.docx

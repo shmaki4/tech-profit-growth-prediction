@@ -1,0 +1,226 @@
+{
+  "benchmarks": {
+    "baseline_is_loss": {
+      "valid_roc_auc": 0.6310075188508382,
+      "roc_auc": 0.6363714321124034,
+      "accuracy": 0.6356482818365579,
+      "f1": 0.5227423167848699,
+      "precision": 0.7618522601984564,
+      "recall": 0.3978695839930905,
+      "log_loss": 0.6438192910483982
+    },
+    "logistic_regression": {
+      "valid_roc_auc": 0.6797074776823124,
+      "roc_auc": 0.684658759551865,
+      "accuracy": 0.6403407450187698,
+      "f1": 0.612958359229335,
+      "precision": 0.6658227848101266,
+      "recall": 0.5678710234633655,
+      "log_loss": 0.6349609395073762
+    },
+    "random_forest": {
+      "valid_roc_auc": 0.6967946538009471,
+      "roc_auc": 0.6992499640653602,
+      "accuracy": 0.6423621137741843,
+      "f1": 0.6210220318237454,
+      "precision": 0.6626938775510204,
+      "recall": 0.5842809845976681,
+      "log_loss": 0.6244011680531749
+    },
+    "hist_gradient_boosting": {
+      "valid_roc_auc": 0.6980117561554107,
+      "roc_auc": 0.6985515239153758,
+      "accuracy": 0.644600057753393,
+      "f1": 0.6272995684760391,
+      "precision": 0.6616097093580325,
+      "recall": 0.5963725349071541,
+      "log_loss": 0.6245461926299004
+    }
+  },
+  "experiments": {
+    "A_raw_17": {
+      "valid_roc_auc": 0.6977779638876734,
+      "roc_auc": 0.6989372414933925,
+      "accuracy": 0.6443112907883338,
+      "f1": 0.6229432922629525,
+      "precision": 0.6650326797385621,
+      "recall": 0.5858644019001008,
+      "log_loss": 0.6242164547173243
+    },
+    "B_plus5_fe": {
+      "valid_roc_auc": 0.7044341058408082,
+      "roc_auc": 0.7084174092724607,
+      "accuracy": 0.6458995090961595,
+      "f1": 0.6284372396030604,
+      "precision": 0.6632555164694596,
+      "recall": 0.5970922700446236,
+      "log_loss": 0.618018452476816
+    },
+    "C_plus5_since_2019": {
+      "valid_roc_auc": 0.6969655842464294,
+      "roc_auc": 0.7059379868700715,
+      "accuracy": 0.647126768697661,
+      "f1": 0.6312056737588653,
+      "precision": 0.6632313302679562,
+      "recall": 0.6021304160069094,
+      "log_loss": 0.620176953681189
+    },
+    "D_final_train_plus_valid": {
+      "valid_roc_auc": null,
+      "roc_auc": 0.7114120181904846,
+      "accuracy": 0.6506641640196361,
+      "f1": 0.6411568409343715,
+      "precision": 0.6612113796267972,
+      "recall": 0.622282999856053,
+      "log_loss": 0.6156903321510502
+    }
+  },
+  "permutation_importance_top10": [
+    {
+      "feature": "roe_proxy",
+      "is_engineered": true,
+      "roc_auc_drop": 0.02906688885801061
+    },
+    {
+      "feature": "margin",
+      "is_engineered": false,
+      "roc_auc_drop": 0.026598885973130405
+    },
+    {
+      "feature": "slog_equity_diff",
+      "is_engineered": true,
+      "roc_auc_drop": 0.021923587675382737
+    },
+    {
+      "feature": "slog_profit",
+      "is_engineered": false,
+      "roc_auc_drop": 0.003689829822503943
+    },
+    {
+      "feature": "slog_equity",
+      "is_engineered": false,
+      "roc_auc_drop": 0.00294422097442395
+    },
+    {
+      "feature": "employees",
+      "is_engineered": false,
+      "roc_auc_drop": 0.002523663447750213
+    },
+    {
+      "feature": "age",
+      "is_engineered": false,
+      "roc_auc_drop": 0.0025071025404630465
+    },
+    {
+      "feature": "slog_profit_diff",
+      "is_engineered": true,
+      "roc_auc_drop": 0.0021312644367098565
+    },
+    {
+      "feature": "history_years",
+      "is_engineered": false,
+      "roc_auc_drop": 0.0016584778865139649
+    },
+    {
+      "feature": "startup_like",
+      "is_engineered": false,
+      "roc_auc_drop": 0.001451839538832944
+    }
+  ],
+  "final_test_diagnostics": {
+    "confusion_matrix": {
+      "tn": 4690,
+      "fp": 2215,
+      "fn": 2624,
+      "tp": 4323
+    },
+    "decile_lift": {
+      "1": 0.23160173160173161,
+      "2": 0.3407942238267148,
+      "3": 0.3458483754512635,
+      "4": 0.41660649819494583,
+      "5": 0.42310469314079424,
+      "6": 0.49530685920577616,
+      "7": 0.527797833935018,
+      "8": 0.6050541516245488,
+      "9": 0.7393501805054151,
+      "10": 0.8896103896103896
+    },
+    "high_confidence_share": 0.19419578400231013,
+    "high_confidence_accuracy": 0.833457249070632
+  },
+  "segments": [
+    {
+      "group": "Текущий год",
+      "segment": "Прибыль >= 0",
+      "rows": 10224,
+      "growth_rate": 0.40913536776212833,
+      "roc_auc": 0.6244795752413492,
+      "accuracy": 0.6119913928012519
+    },
+    {
+      "group": "Текущий год",
+      "segment": "Убыток (is_loss = 1)",
+      "rows": 3628,
+      "growth_rate": 0.7618522601984564,
+      "roc_auc": 0.694950914871094,
+      "accuracy": 0.7596471885336273
+    },
+    {
+      "group": "Страна",
+      "segment": "Латвия (LV)",
+      "rows": 6214,
+      "growth_rate": 0.5053105889925974,
+      "roc_auc": 0.7027106842264482,
+      "accuracy": 0.6425812681042806
+    },
+    {
+      "group": "Страна",
+      "segment": "Эстония (EE)",
+      "rows": 7638,
+      "growth_rate": 0.49842890809112333,
+      "roc_auc": 0.7187893586783938,
+      "accuracy": 0.6572401152134066
+    },
+    {
+      "group": "Тип бизнеса",
+      "segment": "Обычные компании",
+      "rows": 12793,
+      "growth_rate": 0.5002735871179551,
+      "roc_auc": 0.7139450375410605,
+      "accuracy": 0.6528570311889315
+    },
+    {
+      "group": "Тип бизнеса",
+      "segment": "Стартап-профиль",
+      "rows": 1059,
+      "growth_rate": 0.5165250236071766,
+      "roc_auc": 0.6783735146252285,
+      "accuracy": 0.6241737488196412
+    },
+    {
+      "group": "Размер сдвига |Delta|",
+      "segment": "Мелкий сдвиг (<= 5 тыс. EUR)",
+      "rows": 3850,
+      "growth_rate": 0.4935064935064935,
+      "roc_auc": 0.6354534412955466,
+      "accuracy": 0.588051948051948
+    },
+    {
+      "group": "Размер сдвига |Delta|",
+      "segment": "Средний (5-25 тыс. EUR)",
+      "rows": 4827,
+      "growth_rate": 0.513776672881707,
+      "roc_auc": 0.7011422440452466,
+      "accuracy": 0.6424280091153926
+    },
+    {
+      "group": "Размер сдвига |Delta|",
+      "segment": "Крупный (> 25 тыс. EUR)",
+      "rows": 5175,
+      "growth_rate": 0.4960386473429952,
+      "roc_auc": 0.7694189882916966,
+      "accuracy": 0.7049275362318841
+    }
+  ]
+}
